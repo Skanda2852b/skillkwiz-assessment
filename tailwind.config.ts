@@ -73,6 +73,16 @@ const config: Config = {
         "skill-gray": {
           DEFAULT: "#d9d9d9",
         },
+        // Extended colors
+        "skill-indigo": {
+          DEFAULT: "#6366f1",
+          light: "#a5f3fc",
+          darker: "#4f46e5",
+        },
+        "skill-orange": {
+          DEFAULT: "#f97316",
+          light: "#ffedd5",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
